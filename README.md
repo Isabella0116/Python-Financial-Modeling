@@ -1,5 +1,3 @@
-# Python-Financial-Modeling
-Quantitative Analysis of the CSI 300: Rolling Volatility, GARCH Model, Efficient Frontier, and Monte Carlo Simulation
 # Python Financial Modeling
 
 This repository contains a collection of empirical financial modeling projects implemented in Python, covering fixed income, portfolio optimization, asset pricing, and derivatives hedging.
